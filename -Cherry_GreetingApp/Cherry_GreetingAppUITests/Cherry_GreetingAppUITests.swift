@@ -5,7 +5,7 @@
 //  Created by Xianhui Che on 17/05/2016.
 //  Copyright © 2016 Xianhui Che. All rights reserved.
 //
-
+// some random changes 
 import XCTest
 
 class Cherry_GreetingAppUITests: XCTestCase {
